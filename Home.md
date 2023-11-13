@@ -1,0 +1,6 @@
+Welcome to the bs.Frmwrk wiki!
+
+The purpose of this project is to manage most of the common part of developments needed by a new web api application.
+It manages Authentication, Exception Handling, Security, Data Access, Model Mappings, etc...
+
+It use different thirdy part components like: nHibernate, Automapper, ...
